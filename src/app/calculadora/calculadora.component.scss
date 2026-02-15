@@ -68,3 +68,22 @@ button:hover{
 #result{
     font-weight: bold;
 }
+
+.operadores {
+    display: flex;
+    gap: 12px;
+    margin: 16px auto;
+    width: 78%;
+}
+
+.operadores button {
+    flex: 1;           /* cada botão ocupa 1/4 do espaço disponível */
+    padding: 12px 0;
+    width: auto;
+}
+
+/* botão calcular embaixo ocupando toda a largura */
+.calcular {
+    width: 78%;
+    margin-top: 8px auto 0;
+}
